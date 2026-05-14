@@ -1,0 +1,128 @@
+:root{
+    --main-color:  hsl(158, 36%, 37%);
+    --secondary-color: hsl(158, 42%, 18%);
+    --font-family-1: "Montserrat", sans-serif;
+    --font-family-2: "Fraunces", serif;
+}
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box ;
+}
+body{
+    display: flex;
+    background-color:  hsl(30, 38%, 92%);
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    
+}
+.container{
+   
+    
+    display: flex;
+    max-width: 600px;
+    overflow: hidden;
+   justify-content: center;
+    align-items: center;
+    border-radius:10px;
+    background-color: hsl(0, 0%, 100%) ;
+}
+.image{
+    flex:1 ;
+    
+}
+
+  .image img{
+    width:100%;
+    
+    
+    object-fit: cover;
+
+}
+
+
+.info{
+    padding: 30px ;
+    flex: 1;
+    height: 100%;
+    
+    
+
+}
+.title{
+    font-family:var(--font-family-1) ;
+    letter-spacing:5px ;
+    text-transform:uppercase ;
+    color: hsl(228, 12%, 48%) ;
+    font-size:12px ;
+    font-weight:500;
+    margin-bottom: 15px;
+    text-align: left;
+}
+h1{
+    text-align: left;
+    font-family:var(--font-family-2) ;
+    line-height:1 ;
+    margin-bottom:15px ;
+}
+.text{
+    font-size:14px ;
+    max-width:200px ;
+    line-height:1.4 ;
+margin-bottom: 15px;
+    color:hsl(228, 12%, 48%) ; ;
+}
+.price{
+    margin-bottom:15px;
+}
+.price span:first-child{
+    color:var(--main-color);
+    width:200px;
+    font-weight:700 ;
+    font-family:var(--font-family-2) ;
+    font-size:20px ;
+}
+.price sup{
+    color:hsl(228, 12%, 48%)  ;
+    margin-left:15px;
+    font-family:var(--font-family-2) ;
+    font-size:14px;
+    text-decoration: line-through;
+}
+button{
+   background-color: var(--main-color);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s;
+    height:40px ;
+}
+button img{
+    width:20px;
+    height:20px;
+}
+button:hover{
+    background-color:var(--secondary-color) ;
+}
+@media (max-width:772px) {
+    .container{
+        flex-direction: column;
+        
+        
+    }
+   body{
+    padding:70px;
+   };
+}
+
+
+
